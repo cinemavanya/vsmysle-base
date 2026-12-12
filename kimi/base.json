@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-13",
  "edition": "kimi-1",
- "published": "2026-12-12T21:12:15.467+00:00",
+ "published": "2026-12-12T21:17:56.177+00:00",
  "link": "https://cinemavanya.github.io/vsmysle-base/kimi/",
  "titles": {
   "0": "Знакомство",
@@ -24,6 +24,13 @@
      "text": "**Курс перешёл на Kimi AI.** Для первого занятия открой kimi.com. Подписку можно купить из России картой «Мир». Если у тебя уже есть Блокнот, войди с прежним логином. Твои ответы и пометки сохранились."
     }
    ]
+  },
+  "1": {
+   "lock": {
+    "v": 1,
+    "iv": "0ko/4sSpLplptEm6",
+    "data": "vS4Lttimc+0xVT1nXCV0uZSulelhMqipNpwGOu6t5WAAD2bWeWMKVSnlRi+0wOHoNObTe/UUfqtOzpQlBGRN7aj+WgRgMXRKpPgefcg+/EzwSIWgcDjTzMoE+jG9U4gupV39AcR2u4VyDVmikF1nmn8ibVxwauLqTLhdBBqguW4yOE00RbnvRMqMlqqL6xtzUr03YYAlJjzsAWh1+mhfbtYq4RzOi+1Uvg8vE/KiVnKctzLhOTdBG0+jTtJ9XMX2DugND/3aeS+Fy+cPV/tfh7Cd2LVXh8nKuGqWVrRh6T0zZZtvsrikiUJBz8ZW7P0tM4p6eynTKXZqLevBiKSvLpVn+uOHXKTyZzpl8kyUx44OBLjMWCYqQhJERJIikq2vya5iKmYIRAJRknCumhI+NPHJ6di9C5V4b3ye1vqZkvhhMaXca2GNeTrkmHEIA33XRc+Tr+m41ajxgDm/71d0LP/RL+w7LAOZPuA5Ro9TQLDdNWSivjYARJiQAT2fpJ30ujczZnUXh9xVDzNYItJFyEr2veUD8kHYutYc5RaaZlwb9WZEDCo5MKYCPkqgCxmwNZoO95OvHpDMpIQSPUEwnAgi/3Ienow79xi0+6iyUqcUttC6WVqXGA=="
+   }
   }
  }
 }
